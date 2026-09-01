@@ -51,3 +51,6 @@ We've used these terms before in our notes.
 <small>
 <b>By the way, we're not your doctor.</b> This isn't a replacement for studying from an actual medical textbook. If we get a term wrong, it's embarassing and we'll just publish a correction, but if a surgeon gets a term wrong, someone dies. Don't get charged with manslaughter.
 </small>
+
+## Copyright 
+The image of the neatly folded shirt is from Wikimedia Commons at https://commons.wikimedia.org/wiki/File:Camisade_pu%C3%B1o_doble.jpg ; it is &copy; Incal 2011, CC BY-SA 3.0 "Unported".
