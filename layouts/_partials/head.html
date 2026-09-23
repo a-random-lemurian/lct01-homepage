@@ -3,3 +3,11 @@
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}</title>
 {{ partialCached "head/css.html" . }}
 {{ partialCached "head/js.html" . }}
+{{ if .Params.preload_lcp_image }}
+  <link 
+    rel="preload" 
+    as="image" 
+    type="image/webp"
+    imagesrcset="/ukayukay.webp"
+    fetchpriority="high">
+{{ end }}

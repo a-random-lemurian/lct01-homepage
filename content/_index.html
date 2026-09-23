@@ -2,6 +2,7 @@
 title: 'Home'
 date: 2026-05-05
 draft: false
+preload_lcp_image: /ukayukay.webp
 ---
 <div style="margin-bottom: 1rem;">
     <div id="memademay" style="display: none;">
@@ -25,9 +26,12 @@ draft: false
             }
         </script>
     </div>
-    <div
-        style="background-image: url('/ukayukay.jpg'); background-size: cover; background-position: center; padding: 2rem;">
-        <div style="padding: 0.5rem; background: rgba(0,0,0,0.8); border-radius: 5px;">
+    <div class="hero">
+        <picture class="hero-media">
+            <source type="image/webp" srcset="/ukayukay.webp" />
+            <img class="hero-img" src="/ukayukay.jpg">
+        </picture>
+        <div class="hero-text">
             <p>
                 The
                 <b>First Lemurian Clothing Taxonomy</b>
