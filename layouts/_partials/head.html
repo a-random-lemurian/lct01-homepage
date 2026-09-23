@@ -11,3 +11,6 @@
     imagesrcset="/ukayukay.webp"
     fetchpriority="high">
 {{ end }}
+{{if .Params.meta.description }}
+<meta name="description" content="{{.Params.meta.description}}">
+{{end}}
