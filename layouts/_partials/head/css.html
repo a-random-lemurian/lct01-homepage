@@ -1,11 +1,10 @@
 {{- with resources.Get "css/main.scss" }}
-{{- if hugo.IsDevelopment }}
-{{ $sass := resources.Get "css/main.scss" | toCSS }}
-<link rel="stylesheet" href="{{ $sass.Permalink }}">
-{{- else }}
-{{- with . | minify | fingerprint }}
-{{ $sass := resources.Get "css/main.scss" | toCSS | minify }}
-<link rel="stylesheet" href="{{ $sass.Permalink }}">
-{{- end }}
-{{- end }}
+  {{- $opts := dict "transpiler" "dartsass" }}
+  {{- if hugo.IsDevelopment }}
+    {{ $sass := . | toCSS $opts }}
+    <style>{{ $sass.Content | safeCSS }}</style>
+  {{- else }}
+    {{ $sass := . | toCSS $opts | minify }}
+    <style>{{ $sass.Content | safeCSS }}</style>
+  {{- end }}
 {{- end }}
