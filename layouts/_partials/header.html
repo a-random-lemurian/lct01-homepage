@@ -1,26 +1,22 @@
 <section class="official-lemurian-site-banner">
     <div>
         <span class="olsb-title">
-            An official website of Lemuria and his Taxonomy Board power fantasies.
-
-            <button class="olsb-button" type="button" aria-expanded="false">
+            An official website of the programmer and independent researcher Lemuria.
+	    <button class="olsb-button" type="button" aria-expanded="false">
                 <span>Here's how you know</span>
             </button>
         </span>
     </div>
-    <div class="" id="olsb-content">
+    <div class="" hidden id="olsb-content">
         <p>
             <strong>Lemuria's official websites use .lemuria.ph</strong><br>
-            A <strong>lemuria.ph</strong> website belongs to Lemuria, but only if he has enough money to renew it
-            yearly. So would a <strong>.lem</strong> website, but he'll need $1 million and a large trout to <a
-                href="https://newgtldprogram.icann.org/en">slap ICANN with</a> if he wants that TLD.
+            A website whose address is or ends in <strong>lemuria.ph</strong> belongs to Lemuria.
         </p>
-        <p>
+	<p>
             <strong>Secure Lemurian websites use HTTPS</strong><br>
             A lock (<strong>🔒</strong>) or <strong>https://</strong>
             means you've safely connected to a Lemurian website.
-            Share your deepest darkest secrets only if you trust Lemuria with them.
-        </p>
+	</p>
     </div>
     <script>
         const button = document.querySelector(".olsb-button");
@@ -31,6 +27,7 @@
 
             button.setAttribute("aria-expanded", String(!expanded));
             content.classList.toggle("open", !expanded);
+	    content.hidden = expanded;
         });
     </script>
 </section>
